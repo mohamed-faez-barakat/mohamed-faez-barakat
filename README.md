@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Mohamed Faez Barakat 👋
 
-<!--
-**mohamed-faez-barakat/mohamed-faez-barakat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical software projects across mobile, web, and desktop development. My portfolio focuses on turning ideas into working interfaces and improving software quality, usability, and security.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it demonstrates |
+| --- | --- |
+| [Expense Tracker](https://github.com/mohamed-faez-barakat/Expense-Tracker-Flutter) | Flutter/Dart mobile development, Supabase authentication, transaction tracking and dashboards |
+| [Weby](https://github.com/mohamed-faez-barakat/Weby) | Educational website built with HTML, CSS, JavaScript and Bootstrap |
+| [QMM Banking Interface](https://github.com/mohamed-faez-barakat/bank-screens-QMM) | JavaFX desktop application, JDBC and MySQL integration |
+| [Bite App](https://github.com/mohamed-faez-barakat/Bite-App) | Software engineering case study: requirements, feasibility and system design documentation |
+
+## Technologies
+
+- **Mobile:** Flutter, Dart, Supabase
+- **Web:** HTML, CSS, JavaScript, Bootstrap
+- **Desktop & databases:** Java, JavaFX, SQL, MySQL, JDBC
+- **Engineering:** Git, GitHub, requirements analysis, software design
+
+## Current focus
+
+- Building and refining end-to-end portfolio projects.
+- Improving authentication, data access, validation and testing.
+- Publishing usable demos and documenting reproducible setup steps.
+
+Thanks for visiting my profile. Explore the repositories above to see the source code and project documentation.
